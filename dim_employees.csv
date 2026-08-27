@@ -1,0 +1,134 @@
+employee_id,first_name,last_name,department_id,role_title,employment_type,hire_date,termination_date,manager_id,status,hourly_cost_rate
+1,Rahul,Davis,1,Consultant,Full-Time,2021-05-10,,23.0,Active,59.22
+2,Noah,SUZUKI,1,Analyst,Contract,2018-03-20,,72.0,Active,46.15
+3,Arjun,Moore,2,Analyst,Full-Time,2024-11-20,,25.0,Active,46.0
+4,John,Adeyemi,5,Senior Consultant,FULL-TIME,2025-02-14,,93.0,Active,91.87
+5,Amara,Jackson,1,Analyst,Full-Time,2025-02-17,,94.0,Active,42.91
+6,Youssef,Jones,5,Analyst,Full-Time,2020-03-05,2024-03-24,70.0,Inactive,43.11
+7,Ling,Patel,1,Consultant,Full-Time,2024-10-08,,17.0,Active,51.41
+8,Priya,Wilson,6,Analyst,Part-Time,2017-10-10,2023-07-22,64.0,Inactive,48.42
+9,Ngozi,Tanaka,4,Senior Consultant,Full-Time,2021-05-15,,24.0,Active,82.09
+10,David,Nguyen,5,Consultant,Full-Time,2017-09-02,,3.0,Active,61.14
+11,Kwame,Moore,6,Consultant,Full-Time,2018-01-17,2023-03-05,68.0,Inactive,61.73
+12,Michael,Martin,6,Consultant,Contract,2023-11-10,,42.0,Active,68.11
+13,James,Suzuki,3,Consultant,Part-Time,2018-11-07,,79.0,Active,65.64
+14,Jennifer,Garcia,6,Analyst,Part-Time,2023-09-15,2025-03-14,43.0,Inactive,43.14
+15,Susan,Kowalski,6,Analyst,Full-Time,2025-03-28,,96.0,Active,42.84
+16,Joseph,Jones,3,Analyst,Full-Time,2024-04-16,,2.0,Active,48.41
+17,John,Shah,1,Senior Consultant,Contract,2017-06-23,,34.0,Active,78.05
+18,Jessica,Silva,4,Consultant,Full-Time,2018-02-01,,106.0,Active,64.16
+19,Ananya,Miller,1,Analyst,Part-Time,2023-08-12,,49.0,Active,44.17
+20,Sofia,Thomas,1,Senior Consultant,Part-Time,2023-07-20,2025-03-24,4.0,Inactive,87.65
+21,David,Kim,4,Consultant,Part-Time,2018-06-04,,43.0,Active,79.45
+22,Sofia,Jackson,4,Analyst,Contract,2025-09-23,,56.0,Active,49.3
+23,Valentina,Patel,1,Partner,Full-Time,2025-10-26,,,Active,203.5
+24,Barbara,Jones,5,Senior Manager,Full-Time,2024-04-26,,64.0,Active,149.88
+25,Mia,Ivanov,5,Analyst,Full-Time,2024-02-23,,81.0,Active,41.37
+26,Karen,Adeyemi,3,Analyst,Full-Time,2021-10-19,2023-10-06,130.0,Inactive,39.3
+27,Jessica,Ahmed,3,Manager,Full-Time,2019-07-12,,3.0,Active,98.15
+28,Michael,Rodriguez,3,Consultant,Full-Time,2023-11-15,,54.0,Active,60.42
+29,thomas,Müller,4,Analyst,Full-Time,2023-04-15,2024-08-20,71.0,Inactive,47.1
+30,Thomas,Hernandez,6,Senior Consultant,Part-Time,2025-05-25,,29.0,Active,91.04
+31,Ethan,Williams,3,Senior Consultant,Contract,2025-05-30,,94.0,Active,83.59
+32,Wei,Wilson,6,Analyst,Full-Time,2024-12-25,,105.0,Active,42.76
+33,Jessica,Hernandez,2,Manager,Part-Time,2019-03-13,,106.0,Active,96.73
+34,Sarah,Hernandez,6,Analyst,Full-Time,2022-06-27,,57.0,Active,48.96
+35,Joseph,Anderson,1,Consultant,Full-Time,2019-10-18,,72.0,Active,71.13
+36,Ethan,Shah,1,Senior Consultant,Full-Time,2024-06-18,2025-05-15,10.0,Inactive,78.89
+37,Priya ,Nguyen,5,Manager,Contract,2020-10-15,,112.0,Active,100.87
+38,Valentina,Gonzalez,3,Senior Consultant,Part-Time,2019-03-21,,32.0,Active,84.48
+39,Olusegun,Patel,4,Senior Consultant,Full-Time,2024-01-28,,98.0,Active,95.17
+40,Karen,Wang,5,Consultant,Full-Time,2020-07-25,,83.0,Active,66.76
+41,Liam,Hernandez,6,Consultant,FULL-TIME,2019-03-01,2023-10-28,80.0,Inactive,62.93
+42,Liam,Park,1,Analyst,Part-Time,2020-09-27,,99.0,Active,44.78
+43,James,Miller,4,Analyst,Full-Time,2017-02-10,,64.0,Active,39.89
+44,Sofia,Dubois,5,Consultant,Contract,2017-12-16,,130.0,Active,70.42
+45,David,Silva,4,Senior Manager,full-time,2024-07-21,,125.0,Active,134.01
+46,Jessica,Moore,3,Senior Consultant, Full-Time,2023-06-15,2024-04-06,99.0,Inactive,74.83
+47,Arjun,Kowalski,4,Analyst,Part-Time,2018-03-18,,6.0,Active,44.24
+48,James,Khan,3,Analyst,Part-Time,2025-05-08,,57.0,Active,43.46
+49,Fatima,Shah,6,Senior Manager,Part-Time,2025-08-15,,7.0,Active,145.62
+50,Jennifer,Nguyen,2,Manager,Part-Time,2020-01-02,,55.0,Active,120.19
+51,Sarah,Kim,3,Manager,Full-Time,2022-05-03,,90.0,Active,122.07
+52,John,Johnson,2,Manager,Full-Time,2023-11-09,,122.0,Active,111.54
+53,Youssef,Taylor,3,Consultant,full-time,2023-08-23,,42.0,Active,63.67
+54,Mason,Chen,4,Consultant,Full-Time ,2020-03-13,2024-01-04,31.0,Inactive,63.09
+55,Ngozi,Ahmed,1,Manager,Contract,2023-01-26,,126.0,Active,86.63
+56,Sofia,Martinez,4,Analyst,Full-Time,2024-07-07,,124.0,Active,46.24
+57,Priya,Thomas,1,Analyst,Full-Time,2024-05-14,,98.0,Active,46.63
+58,Emma,Wilson,3,Consultant,Full-Time,2019-10-28,,49.0,Active,64.14
+59,Kwame,Thomas,6,Consultant,Part-Time,2025-10-02,,5.0,Active,60.1
+60,Karen,Tanaka,3,Partner,Part-Time,2024-12-05,,,Active,222.46
+61,Sarah,Martin,3,Partner,Full-Time,2020-10-05,,,Active,199.7
+62,Richard,Wilson,6,Consultant,Part-Time,2017-01-14,,26.0,Active,56.3
+63,Karen,Smith,6,Analyst,Contract,2022-05-30,,75.0,Active,45.37
+64,Emma,Miller,1,Consultant,Contract,2017-07-21,,48.0,Active,62.75
+65,Linda,Jones,4,Analyst,Part-Time,2022-04-27,2024-09-28,78.0,Inactive,46.72
+66,Olusegun,Suzuki,5,Analyst,Contract,2017-01-22,,114.0,Active,44.07
+67,Mason,Park,1,Analyst,Contract,2023-07-23,,54.0,Active,46.22
+68,Jessica,Lopez,5,Analyst,Full-Time,2018-05-04,,121.0,Active,44.97
+69,Youssef,Adeyemi,1,Senior Consultant,Full-Time,2024-02-10,,58.0,Active,79.73
+70,Robert,Brown,2,Senior Consultant,Full-Time,2024-08-14,,120.0,Active,90.26
+71,Noah,KOWALSKI,4,Consultant,Part-Time,2022-06-22,,83.0,Active,72.31
+72,Mason,Tanaka,1,Consultant,Full-Time,2023-12-25,,114.0,Active,72.24
+73,Rahul,Rossi,1,Analyst,Part-Time,2019-03-08,,27.0,Active,43.22
+74,Charles,Wang,5,Analyst,Full-Time,2019-05-24,,30.0,Active,48.32
+75,James,Kowalski,4,Analyst,Part-Time,2017-02-08,,128.0,Active,51.14
+76,Isabella,Rodriguez,3,Analyst, Part-Time,2025-09-19,,62.0,Active,48.14
+77,Jennifer,Anderson,1,Consultant,Part-Time,2023-11-12,,75.0,Active,68.38
+78,Liam,Thomas,4,Analyst,Contract,2020-10-13,,35.0,Active,40.6
+79,Olusegun,Shah,5,Senior Consultant,Full-Time,2024-08-02,,126.0,Active,89.22
+80,Arjun,Novak,5,Analyst,Part-Time,2019-04-24,,62.0,Active,44.42
+81,John,Patel ,6,Consultant,Part-Time,2025-02-19,,39.0,Active,63.14
+82,Arjun,Miller,4,Senior Consultant,full-time,2017-10-18,2023-07-27,105.0,Inactive,88.78
+83,Arjun,Park,6,Manager,Part-Time,2024-11-03,,98.0,Active,122.0
+84,Emma,Kowalski,1,Analyst,Contract,2019-09-12,,24.0,Active,54.14
+85,Michael,Okafor,2,Analyst,Full-Time,2023-04-05,,15.0,Active,39.82
+86,Ava,Kim,5,Consultant,Full-Time,2022-01-13,,98.0,Active,71.19
+87,Elizabeth,Anderson,4,Senior Consultant,Full-Time,2022-10-25,,120.0,Active,89.2
+88,Carlos,Khan,5,Analyst,Full-Time,2025-05-18,,117.0,Active,49.38
+89,Liam,Miller,2,Analyst,Part-Time,2024-08-28,,76.0,Active,45.81
+90,Amara,Brown,5,Analyst,Part-Time,2024-08-09,,59.0,Active,48.05
+91,amelia,Taylor,6,Analyst,Full-Time,2023-03-22,,113.0,Active,45.63
+92,Charles,Patel,6,Senior Consultant,Part-Time,2021-06-09,,94.0,Active,76.73
+93,Thomas,Silva,3,Senior Consultant,Full-Time,2025-08-17,,37.0,Active,89.99
+94,Ling,Wang,5,Analyst,Full-Time,2018-06-30,2024-09-01,32.0,Inactive,41.56
+95,Mia,Chen,6,Consultant, Full-Time,2020-04-19,,84.0,Active,69.0
+96,Youssef,Martin,6,Manager,Part-Time,2022-05-31,,78.0,Active,121.16
+97,Ethan,Rodriguez,4,Senior Consultant,Part-Time,2018-03-22,,40.0,Active,79.1
+98,Amelia,Kim,3,Consultant,Full-Time,2024-03-20,,61.0,Active,65.76
+99,Ethan,Khan,1,Analyst,Part-Time,2021-07-20,,117.0,Active,48.16
+100,Mary,Brown,3,Senior Consultant,Full-Time,2024-02-25,2025-11-13,54.0,Inactive,83.37
+101,Amara,Martinez,5,Manager,Full-Time,2021-04-19,,65.0,Active,134.06
+102,William,Smith,3,Consultant,Full-Time,2023-02-02,2023-05-26,33.0,Inactive,65.49
+103,Liam,Okafor,3,Analyst,Contract,2025-07-14,,12.0,Active,41.53
+104,Karen,Adeyemi,6,Analyst,Full-Time,2017-07-20,,110.0,Active,48.52
+105,Robert,Garcia,3,Senior Consultant,Contract,2021-07-04,,84.0,Active,84.16
+106,Noah,Suzuki,4,Partner,Full-Time,2023-08-23,,,Active,211.85
+107,Susan,Nguyen,4,Partner,Full-Time,2017-11-01,,,Active,192.76
+108,Thomas,Ahmed,2,Consultant,Part-Time,2021-12-18,2023-06-08,96.0,Inactive,69.04
+109,Isabella,Novak,3,Manager,Full-Time,2018-03-06,,14.0,Active,101.85
+110,Mason,Müller,2,Consultant,Full-Time,2024-04-04,,90.0,Active,62.33
+111,mason,Anderson,4,Senior Manager,Contract,2023-02-23,,69.0,Active,147.06
+112,Arjun,Khan,1,Analyst,Full-Time,2025-03-31,2025-06-30,24.0,Inactive,51.35
+113,Arjun,Hernandez,3,Senior Consultant,Full-Time,2023-06-23,,40.0,Active,92.19
+114,Sarah,Okafor,6,Senior Consultant,Part-Time,2017-12-18,,56.0,Active,85.35
+115,charles,Tanaka,4,Senior Consultant,Contract,2023-04-04,,15.0,Active,78.48
+116,Kwame,Taylor,3,Analyst,Full-Time,2017-05-05,,45.0,Active,49.98
+117,Isabella,Khan,1,Manager,Part-Time,2023-03-28,,118.0,Active,112.68
+118,Mason,Wang,6,Senior Manager,Part-Time,2018-05-18,2024-01-28,44.0,Inactive,142.88
+119,Mei,Garcia,4,Consultant,Full-Time,2018-06-06,,102.0,Active,72.47
+120,Amara,Hernandez,1,Senior Consultant,Contract,2025-11-10,,90.0,Active,85.05
+121,Elizabeth,Thomas,1,Senior Consultant,Full-Time,2020-12-22,,20.0,Active,86.58
+122,Kwame,Ivanov,5,Consultant,Part-Time,2024-10-23,,81.0,Active,65.92
+123,karen,Moore,5,Consultant,Full-Time,2022-02-02,,116.0,Active,65.86
+124,Amelia,Suzuki,5,Analyst,Part-Time,2022-06-17,,49.0,Active,41.92
+125,Patricia,Okafor,1,Consultant,Full-Time,2023-06-22,,45.0,Active,55.7
+126,Ava,Park,2,Consultant,Full-Time,2019-10-01,,87.0,Active,66.86
+127,Arjun,Jones,3,Analyst,Full-Time,2025-03-02,,39.0,Active,41.78
+128,Wei,Martin,6,Consultant,Part-Time,2021-12-20,,97.0,Active,63.26
+129,Youssef,Dubois,1,Senior Consultant,Part-Time,2022-09-19,,47.0,Active,88.74
+130,Richard,Anderson,2,Analyst,Full-Time,2021-10-14,,10.0,Active,40.42
+56,Sofia,Martinez,4,Analyst,Full-Time,2024-07-07,,124.0,Active,46.24
+41,Liam,Hernandez,6,Consultant,FULL-TIME,2019-03-01,2023-10-28,80.0,Inactive,62.93
+20,Sofia,Thomas,1,Senior Consultant,Part-Time,2023-07-20,2025-03-24,4.0,Inactive,87.65
